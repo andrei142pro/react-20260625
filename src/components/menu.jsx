@@ -1,15 +1,11 @@
-import { Ingredients } from "./ingredients.jsx";
+import { DishListItem } from "./dishListItem.jsx";
 
-export const Menu = ({ menu }) => {
+export const Menu = ({ dishlist }) => {
   return (
-    <li>
-      <ul>
-        <li>Блюдо: {menu.name}</li>
-        <li>Цена: {menu.price}</li>
-        <li>
-          Состав: <Ingredients ingredients={menu.ingredients} />
-        </li>
-      </ul>
-    </li>
+    <ul>
+      {dishlist.map((dishlistitem) => (
+        <DishListItem dishlistitem={dishlistitem} />
+      ))}
+    </ul>
   );
 };

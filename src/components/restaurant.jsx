@@ -1,18 +1,15 @@
-import { MenuList } from "./menu-list.jsx";
+import { Menu } from "./menu.jsx";
 import { Reviews } from "./reviews.jsx";
 
 export const Restaurant = ({ restaurant }) => {
+  const { name, menu, reviews, id } = restaurant;
   return (
-    <div>
-      <h1>{restaurant.name}</h1>
+    <li key={id}>
+      <h2>{name}</h2>
       <h3>Меню</h3>
-      <ul>
-        <MenuList menulist={restaurant.menu} />
-      </ul>
+      <Menu dishlist={menu} />
       <h3>Отзывы</h3>
-      <ul>
-        <Reviews reviews={restaurant.reviews} />
-      </ul>
-    </div>
+      <Reviews reviews={reviews} />
+    </li>
   );
 };

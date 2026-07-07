@@ -4,9 +4,7 @@ export const Restaurants = ({ restaurants }) => {
   return (
     <ul>
       {restaurants.map((restaurant) => (
-        <li>
-          <Restaurant restaurant={restaurant} />
-        </li>
+        <Restaurant restaurant={restaurant} />
       ))}
     </ul>
   );

@@ -1,10 +1,12 @@
 export const Review = ({ review }) => {
+  const {user, text, rating} = review;
+
   return (
     <li>
       <ul>
-        <li>Пользователь: {review.user}</li>
-        <li>Отзыв: {review.text}</li>
-        <li>Оценка: {review.rating}</li>
+        <li>Пользователь: {user}</li>
+        <li>Отзыв: {text}</li>
+        <li>Оценка: {rating}</li>
       </ul>
     </li>
   );
